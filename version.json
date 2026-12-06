@@ -1,8 +1,8 @@
 {
-    "versionCode":  2,
-    "versionName":  "1.1.0",
-    "notes":  "Print buttons for recipes, the meal plan and the shopping list, and updates from inside the app (Settings \u003e Check for updates).",
-    "apkUrl":  "https://github.com/DangerPencil/meal-planner-releases/releases/download/v1.1.0/MealPlanner-1.1.0.apk",
-    "md5":  "ec736da5c7bd1434d497a37efea6402d",
-    "sha256":  "ecd3cf704544477f11ea17e2c364e26b45b7d32461842b0fe0ab43ba4148d6d3"
+    "versionCode":  3,
+    "versionName":  "1.2.0",
+    "notes":  "Do everything the PC app does: add and edit meals, ingredients, categories, the plan and the shopping list. Syncs through OneDrive from anywhere; sign in to Microsoft and scan the code on the PC (needs Meal Planner for PC 1.4.0).",
+    "apkUrl":  "https://github.com/DangerPencil/meal-planner-releases/releases/download/v1.2.0/MealPlanner-1.2.0.apk",
+    "md5":  "8d4fadfb95f6a5e11ffaa104a4265d3f",
+    "sha256":  "00c9032061b21735c3d08aa6e050a223a9d21645930bdf33c5fa744cf556b635"
 }
