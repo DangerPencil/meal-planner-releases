@@ -1,8 +1,8 @@
 {
-    "versionCode":  4,
-    "versionName":  "1.2.1",
-    "notes":  "Dark mode: Settings \u003e Appearance lets you match the mobile device, or pick light or dark.",
-    "apkUrl":  "https://github.com/DangerPencil/meal-planner-releases/releases/download/v1.2.1/MealPlanner-1.2.1.apk",
-    "md5":  "88cb3a8bae242d81a64ce71c3caf4fc3",
-    "sha256":  "f0bd1d5fe5bb07e4d471cc1ec8a66c04bd3c0c0bd15cf41a1046845b1f8d34c1"
+    "versionCode":  5,
+    "versionName":  "1.2.2",
+    "notes":  "Shopping list: tap an item for Bought, Unavailable or Remove. Checked and Unavailable items get their own sublists at the bottom.",
+    "apkUrl":  "https://github.com/DangerPencil/meal-planner-releases/releases/download/v1.2.2/MealPlanner-1.2.2.apk",
+    "md5":  "18c121312b05072bebee20ef2bdda80c",
+    "sha256":  "0803f299b36970b872da55f7fee7943e3ff9e15f8ecfb1a5d92ee665703fbdb6"
 }
