@@ -1,8 +1,8 @@
-version: 1.4.1
+version: 1.4.2
 files:
-  - url: https://github.com/DangerPencil/meal-planner-releases/releases/download/desktop-v1.4.1/MealPlanner-Setup-1.4.1.exe
-    sha512: nyRoLrF/+iPwlJvziRHYgyiqMP3IKixXZzlJ6v9EIWPE49nIhzgDLAPJOs0Bx4JzO4a3p46rKDRe5Y39a4/Ohw==
-    size: 103241797
-path: https://github.com/DangerPencil/meal-planner-releases/releases/download/desktop-v1.4.1/MealPlanner-Setup-1.4.1.exe
-sha512: nyRoLrF/+iPwlJvziRHYgyiqMP3IKixXZzlJ6v9EIWPE49nIhzgDLAPJOs0Bx4JzO4a3p46rKDRe5Y39a4/Ohw==
-releaseDate: '2026-12-06T01:54:11.069Z'
+  - url: https://github.com/DangerPencil/meal-planner-releases/releases/download/desktop-v1.4.2/MealPlanner-Setup-1.4.2.exe
+    sha512: d2EBDRZ5wdCu3Zpgd7HGJaTjt+pFZfivDg4ICAgKA8HQMAS99nTlrJ9pc95RtPaOGyPd1seL3XJt2tFJlO4iTg==
+    size: 103244553
+path: https://github.com/DangerPencil/meal-planner-releases/releases/download/desktop-v1.4.2/MealPlanner-Setup-1.4.2.exe
+sha512: d2EBDRZ5wdCu3Zpgd7HGJaTjt+pFZfivDg4ICAgKA8HQMAS99nTlrJ9pc95RtPaOGyPd1seL3XJt2tFJlO4iTg==
+releaseDate: '2026-12-14T19:53:04.313Z'
